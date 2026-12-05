@@ -2,6 +2,8 @@
 
 **A creative desktop video editor for stories in motion.**
 
+![VreinnnVideo editing workspace with preview and timeline](assets/vreinnnvideo-editor.png)
+
 VreinnnVideo brings video, audio, graphics, motion, and effects together in a
 multi-track editing workspace. Shape a sequence with precise timeline tools,
 animate details with keyframes, and finish with GPU-accelerated rendering.
