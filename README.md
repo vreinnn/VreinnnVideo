@@ -1,32 +1,41 @@
-# VreinnnVideo Release Site
+# VreinnnVideo
 
-This folder contains the static product and download page. The page reads the
-latest published GitHub Release at runtime; release files are not copied into
-this folder.
+**A creative desktop video editor for stories in motion.**
 
-## Configure the repository
+VreinnnVideo brings video, audio, graphics, motion, and effects together in a
+multi-track editing workspace. Shape a sequence with precise timeline tools,
+animate details with keyframes, and finish with GPU-accelerated rendering.
 
-`site-config.json` is configured for `zhafkiell/VreinnnVideo`. Update its owner
-or name if you move the repository. The repository must be public for
-unauthenticated release lookups to work.
+**[Visit the official website](https://vreinnn.my.id/projects/vreinnnvideo)**
+· **[Download the latest release](https://github.com/zhafkiell/VreinnnVideo/releases/latest)**
+· **[Browse all releases](https://github.com/zhafkiell/VreinnnVideo/releases)**
 
-## Publish a release
+## Features
 
-1. In the VreinnnVideo application workspace, run
-   `scripts/export_production_dist.bat` to build the installer.
-2. Create a release in this repository and attach the generated Windows
-   installer and/or a portable archive. The download page prefers an `.exe`
-   installer, then a `.zip` build.
-3. Publish the release. The page will display its version, date, and available
-   downloads automatically. The application source is not part of this
-   distribution-site repository.
+- **Multi-track timeline** — arrange and layer video, audio, images, text, and
+  shapes in one sequence.
+- **Keyframe animation** — animate transforms and effects with easing curves,
+  motion paths, and speed curves.
+- **Creative effects** — build a look with transitions, masks, compositing,
+  color adjustments, and GPU-powered visual effects.
+- **AI-assisted tools** — remove backgrounds, enhance images, and work with
+  audio tools from the editing workflow.
+- **3D workspace** — position and animate clips in a Three.js-powered 3D scene.
+- **Windows desktop app** — designed for Windows 10 and Windows 11, 64-bit.
 
-## Publish this page with GitHub Pages
+## Downloads
 
-The workflow in `.github/workflows/deploy-release-site.yml` deploys this folder
-to GitHub Pages on pushes to `main` or `master`, and can also be started
-manually. In the repository settings, set **Pages → Build and deployment →
-Source** to **GitHub Actions**.
+Releases and downloadable builds are published on the
+[GitHub Releases page](https://github.com/zhafkiell/VreinnnVideo/releases).
+The latest installer will be available from
+[Latest release](https://github.com/zhafkiell/VreinnnVideo/releases/latest)
+after a release is published.
 
-The page uses GitHub's public Releases API and needs no API token. If there are
-no published releases yet, it shows a link to the repository's releases page.
+## Links
+
+- [Official website](https://vreinnn.my.id/projects/vreinnnvideo)
+- [GitHub releases](https://github.com/zhafkiell/VreinnnVideo/releases)
+- [Report an issue](https://github.com/zhafkiell/VreinnnVideo/issues)
+
+This repository is for VreinnnVideo information and release downloads. It does
+not contain the application's source code.
