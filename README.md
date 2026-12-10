@@ -41,5 +41,13 @@ after a release is published.
 - [TikTok](https://www.tiktok.com/@vreinnn.id)
 - [Report an issue](https://github.com/vreinnn/VreinnnVideo/issues)
 
+## Third-Party Licenses & FFmpeg Source
+
+VreinnnVideo bundles FFmpeg (`n9.1-16-gc287508b84-20261209`, GPLv3) as an
+external command-line tool. The corresponding FFmpeg source code archive and
+license details are available in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and on the
+[FFmpeg Source Code release](https://github.com/vreinnn/VreinnnVideo/releases/tag/ffmpeg-source-n9.1-c287508b84).
+
 This repository is for VreinnnVideo information and release downloads. It does
 not contain the application's source code.
